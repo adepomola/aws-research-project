@@ -199,7 +199,7 @@ Cloud deployment models define how cloud infrastructure is deployed, managed, an
 
 ## Cloud Deployment Models Diagram
 
-![Cloud Deployment Models](screenshots/05-deployment-models.jpg)
+![Cloud Deployment Models](screenshots/05-deployment-models.jpeg)
 
 *Figure 1:* Cloud Deployment Models (Public Cloud, Private Cloud, and Hybrid Cloud).
 
@@ -582,7 +582,7 @@ These services work together to host applications, store files, and provide secu
 
 ## Basic AWS Cloud Architecture Diagram
 
-![Basic Cloud Architecture](screenshots/06-basic-cloud-architecture.jpg)
+![Basic Cloud Architecture](screenshots/06-basic-cloud-architecture.jpeg)
 
 *Figure 5:* Basic AWS Cloud Architecture illustrating the interaction between users, Amazon VPC, Amazon EC2, and Amazon S3.
 
@@ -960,7 +960,7 @@ AWS provides highly durable infrastructure, managed networking, automatic backup
 
 ## Proposed AWS Architecture
 
-![Java Containerized Application Architecture](screenshots/07-java-container-architecture.jpg)
+![Java Containerized Application Architecture](screenshots/07-java-container-architecture.jpeg)
 
 *Figure 7:* AWS architecture for hosting a Java containerized application capable of serving approximately 500 concurrent users.
 
